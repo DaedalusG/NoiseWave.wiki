@@ -51,7 +51,7 @@ A SoundCloud-inspired application
 | UPDATE    | Change profile pic, email, age, password      | A form for editing a user's account details
 | DELETE    | Delete a user from the database               | A button that deletes a user's account
 
-- If the user has not signed up for a noiseWave profile, the splash page should display a prompt asking for the user to sign in or create an account. If the user 
+- If the user has not signed up for a noiseWave profile, the splash page should display a prompt asking for the user to sign in or create an account.
 - A user should be able to create a profile capturing information about themselves including an image of the user, a username, a name, their birthdate, and their email. Once created a user should be able to log on to noiseWave via their username.
 - When logged in: 
   - The user should be able to like songs.
