@@ -8,10 +8,10 @@ A SoundCloud-inspired application
       - [Authentication](#authentication)
       - [Authorization](#authorization)
     - [Comments](#comments)
+    - [Likes](#likes)
     - [Hosting](#hosting)
     - [Documentation](#documentation)
   - [Bonus Features](#bonus-features)
-    - [Likes](#likes)
     - [Playlists](#playlists)
     - [Search Bar](#search-bar)
     - [Waveform Visualization Comments](#waveform-visualization-comments)
@@ -56,6 +56,16 @@ A SoundCloud-inspired application
   - The user should have the ability to upload songs from their computer to the noiseWave library. Once a song is uploaded the user should have the ability to edit meta information about the song, and remove the song from the noiseWave library.
   - A user should be able to logout of noiseWave
 
+#### Authentication
+
+- User authentication will be handled using Javascript Web Tokens through the Express framework. Logging in allows users access full site functionality including creating, updating, and deleting content.
+- Without authentication, users should still be able to browse content and listen to any music in the application.
+
+#### Authorization
+
+- A user should only be able to edit or delete their own songs/comments/likes/profile
+
+
 ### Comments
 
 |           | API                                                         | Front-End
@@ -77,16 +87,6 @@ A SoundCloud-inspired application
 
 - Users should be able to leave likes on a song.
 - A song's likes should be visible on its page.
-
-#### Authentication
-
-- User authentication will be handled using Javascript Web Tokens through the Express framework. Logging in allows users access full site functionality including creating, updating, and deleting content.
-- Without authentication, users should still be able to browse content and listen to any music in the application.
-
-#### Authorization
-
-- A user should only be able to edit or delete their own songs/comments/likes/profile
-
 
 ### Hosting
 
