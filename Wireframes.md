@@ -1,15 +1,15 @@
 # Wireframes
-## /explore
+## /noiseWave/explore
 ![](https://i.imgur.com/aV2I7dJ.jpg)
 
-## /:user
+## /noiseWave/:user
 ![](https://i.imgur.com/cai1kW4.jpg)
 
-## /upload
+## /noisewave/:user/upload
 ![](https://i.imgur.com/etNZ21g.jpg)
 
-## /:song
+## /noiseWave/:user/:song
 ![](https://i.imgur.com/StNcAuk.jpg)
 
-## /:search
+## /noiseWave/search/:query
 ![](https://i.imgur.com/hLmEQjk.jpg)
