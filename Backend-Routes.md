@@ -47,9 +47,4 @@
 | /api/search?query=string     | POST            | Gets a list of all songs or users that match the query
 | /api/search                  | POST            | Gets a list of all songs or users that match the query
 
-- get 1 song
-- get all songs by user
-- get all songs?????
-- get songs that match query??
- 
-- get users that match query??
+
