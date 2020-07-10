@@ -8,10 +8,10 @@ A SoundCloud-inspired application
       - [Authentication](#authentication)
       - [Authorization](#authorization)
     - [Comments](#comments)
-    - [Likes](#likes)
     - [Hosting](#hosting)
     - [Documentation](#documentation)
   - [Bonus Features](#bonus-features)
+    - [Likes](#likes)
     - [Playlists](#playlists)
     - [Search Bar](#search-bar)
     - [Waveform Visualization Comments](#waveform-visualization-comments)
@@ -35,6 +35,14 @@ A SoundCloud-inspired application
   - The music player on a song page will use a waveform visualization of the song as the song's progress bar.
   - A song page will display comments on the song from users, along with an input field to post new comments.
 - When a user navigates away from a song's page, the song will continue to play in a smaller player at the bottom of the page.
+  - The music player modal will contain:
+    - previous track, play/pause, next track
+    - shuffle, repeat 
+    - basic progress bar 
+    - volume level
+    - song/artist names and image
+    - like button
+    - Playlist popout button (when playlists are implmenting)
 - A user should have the ability to upload songs to the websites database, as well as edit information about songs after upload.
 - The songs should be hosted through Amazon S3 hosting services.
 
@@ -55,16 +63,6 @@ A SoundCloud-inspired application
   - The user should be able to comment on songs. Comments should be displayed with a thumbnail picture of the user and the comment  listed chronologically beneath the song's main progress bar and display field. 
   - The user should have the ability to upload songs from their computer to the noiseWave library. Once a song is uploaded the user should have the ability to edit meta information about the song, and remove the song from the noiseWave library.
   - A user should be able to logout of noiseWave
-
-#### Authentication
-
-- User authentication will be handled using Javascript Web Tokens through the Express framework. Logging in allows users access full site functionality including creating, updating, and deleting content.
-- Without authentication, users should still be able to browse content and listen to any music in the application.
-
-#### Authorization
-
-- A user should only be able to edit or delete their own songs/comments/likes/profile
-
 
 ### Comments
 
@@ -88,6 +86,25 @@ A SoundCloud-inspired application
 - Users should be able to leave likes on a song.
 - A song's likes should be visible on its page.
 
+### Search Bar
+
+- This feature allows users to search for songs and users.
+  - The searchbar will appear in the navbar at the top of the screen center left, and display as an input field
+  - The search should display results for search string matches to song title, and username.
+
+
+
+#### Authentication
+
+- User authentication will be handled using Javascript Web Tokens through the Express framework. Logging in allows users access full site functionality including creating, updating, and deleting content.
+- Without authentication, users should still be able to browse content and listen to any music in the application.
+
+
+#### Authorization
+
+- A user should only be able to edit or delete their own songs/comments/likes/profile
+
+
 ### Hosting
 
 - The web app will be hosted on Heroku so that it will be accessible via URL
@@ -104,9 +121,7 @@ A SoundCloud-inspired application
 
 - This feature allows users to create named playlists, add songs to their playlists, and play their playlists.
 
-### Search Bar
 
-- This feature allows users to search for songs and users.
 
 ### Waveform Visualization Comments
 
